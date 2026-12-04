@@ -1,16 +1,13 @@
 .Liste-Projet {
     position: relative;
     background-color: var(--light-green);
-    height: 90vh;
-
-
+    height: auto;
 
 
 
     video {
         height: inherit;
         width: inherit;
-
         object-fit: cover;
 
     }
@@ -40,7 +37,7 @@
 
 .Div-Projet {
     width: 41vw;
-    height: 40vh;
+    height: 22vw;
     border-radius: 15px;
     overflow: hidden;
 

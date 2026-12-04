@@ -130,7 +130,7 @@ span:nth-child(3) {
 
 .images-vigne01 {
 
-    height: 350px;
+    height: 35vh;
     right: -60px;
     top: -10px;
     rotate: 8deg;
@@ -139,7 +139,7 @@ span:nth-child(3) {
 
 .images-vigne02 {
 
-    height: 450px;
+    height: 45vh;
     left: -60px;
     bottom: -200px;
     rotate: 5deg;
