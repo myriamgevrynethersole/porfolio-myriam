@@ -148,20 +148,24 @@
 
 #vigne03 {
     display: none;
+   
+ 
+    
+   
 }
 
 svg {
-
-    scale: 1.2;
     position: absolute;
     overflow: visible;
+    width: 10%;
+    max-height: 18%;
+    height: auto;
     rotate: 80deg;
-    top: 140%;
-    left: 10%;
+    top: 120%;
+    left: 25vw;
     z-index: 1;
-
-    @media (max-width: 992px) {scale: 1.1;}
-    @media (max-width: 768px) {scale: 1;}
+  
+   
 
 
     .cls-5,
