@@ -20,19 +20,26 @@
     position: absolute;
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    justify-items: flex-end;
+    
+
     bottom: 0;
     left: 0;
     width: 41vw;
     height: 0;
     overflow: hidden;
-
     background-color: #fff9ecdc;
-    padding: -0px 25px;
+    padding: 0px 25px;
     border-radius: 0px 0px 15px 15px;
     color: var(--green);
 
-    
+    h3 {
+        padding: 0;
+
+        align-self: center;
+    }
+
+
 }
 
 .Div-Projet {
@@ -41,7 +48,6 @@
     border-radius: 15px;
     overflow: hidden;
 
-
 }
 
 .Div-Projet:hover {
@@ -49,7 +55,9 @@
     .Info-Projet {
         transition-duration: 0.3s;
         overflow: hidden;
-        height: 20%;
+        height: auto;
+          padding: 10px 25px;
+
     }
 
     .Titre-Projet {
@@ -69,12 +77,18 @@
 
 .Tag-Projet {
     display: flex;
+    flex-wrap: wrap;
     gap: 5px;
     translate: 125% 0;
+    justify-items: center;
+
     p {
+        white-space: nowrap;
+        align-self: center;
         border: solid 1px var(--green);
         border-radius: 50px;
         padding: 5px 10px;
+
     }
 }
 
@@ -88,7 +102,6 @@
 }
 
 .Projets-Scroller {
-
     margin: 20px 5vw;
     display: flex;
     flex-direction: row;
