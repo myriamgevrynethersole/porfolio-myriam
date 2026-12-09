@@ -200,7 +200,9 @@ const About_Me = () => {
           </g>
         </g>
       </svg>
-      <h2>À propos de moi</h2>
+      <div className="TitreAbout-Me">
+        <h2  >À propos de moi</h2>
+      </div>
       <div className="Contenue">
         <div className="Image">
           <img className="Image_Moi" src="./images/png/image_moi.png" alt="" />

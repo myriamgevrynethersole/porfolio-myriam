@@ -3,6 +3,8 @@
     margin-top: 50vw;
 
 
+
+
     @media (max-width: 768px) {
         margin-top: 45vw;
 
@@ -50,6 +52,7 @@
 
 
 
+
         @media (max-width: 992px) {
             padding: 40px 60px;
             gap: 30px 50px;
@@ -66,7 +69,7 @@
         background-color: hsla(41, 100%, 96%, 0.5);
         border-radius: 30px;
         padding: 0 20px;
-        z-index: 5;
+        z-index: 10;
 
 
     }
@@ -146,9 +149,23 @@
 
 }
 
+.TitreAbout-Me {
+    position: relative;
+    text-align: center;
+    z-index: 100;
+    
+    h2 {
+        background-color: hsla(41, 100%, 96%, 0.5);
+        border-radius: 30px;
+         padding: 10px 20px;
+        width: max-content;
+        margin: auto;
+    }
+}
+
 #vigne03 {
     display: none;
-
+    z-index: 1;
 
 
 
@@ -165,7 +182,7 @@
     left: 25vw;
     z-index: 1;
 
-  
+
 
 
 
