@@ -1,54 +1,189 @@
 .About-Me {
     z-index: 5;
-    margin-top: 600px;
+    margin-top: 50vw;
+
+
+
+
+    @media (max-width: 768px) {
+        margin-top: 45vw;
+
+    }
+
+    @media (max-width: 576px) {
+        margin-top: 40vw;
+    }
+
 
 
     .Image {
-        height: 600px;
+        grid-area: 1 / 1 / span 2 / span 1;
+        height: auto;
+        width: 30vw;
         background-image: url(../../../public/images/svg/forme.svg);
         background-repeat: no-repeat;
-        background-position: center;
+        background-position: start;
         z-index: 5;
+        justify-self: start;
+
+        @media (max-width: 992px) {
+            grid-area: span 1
+        }
+
+        @media (max-width: 576px) {
+            justify-self: center;
+            width: 60vw;
+        }
+
+
     }
 
     .Contenue {
+        height: auto;
         display: grid;
-        grid-template-columns: 2fr 3fr;
-        justify-items: center;
+        gap: 50px 80px;
+        padding: 50px 100px;
+        grid-template-columns: auto auto;
+        grid-template-rows: auto 1fr;
+        justify-items: start;
+        align-items: start;
+
+
+
+
+
+
+        @media (max-width: 992px) {
+            padding: 40px 60px;
+            gap: 30px 50px;
+        }
+
+        @media (max-width: 576px) {
+            grid-template-columns: auto;
+            grid-template-rows: auto 1fr auto;
+        }
     }
 
     .Infos {
-        padding: 30px 50px;
+        /* padding: 30px 50px; */
+        background-color: hsla(41, 100%, 96%, 0.5);
+        border-radius: 30px;
+        padding: 0 20px;
+        z-index: 10;
+
+
     }
 
     .Image_Moi {
         height: inherit;
+        width: inherit;
         mask-image: url(../../../public/images/svg/forme.svg);
-        mask-position: center;
+        mask-position: start;
         mask-repeat: no-repeat;
         bottom: 0;
     }
 
+    .Contactes {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+
+        @media (max-width: 1200px) {
+            gap: 10px;
+
+        }
+
+        @media (max-width: 992px) {
+            grid-area: 2 / 1 / span 1 / span 2;
+            justify-self: end;
+
+        }
+
+        @media (max-width: 576px) {
+            grid-area: span 1;
+            flex-direction: row;
+            flex-wrap: wrap;
+
+        }
+
+    }
+
     .Contactez-Moi {
-        margin-top: 50px;
+        background-color: hsla(41, 100%, 96%, 0.5);
+        border-radius: 30px;
+        padding: 20px;
+        z-index: 5;
+
+        h3 {
+            padding-bottom: 20px;
+
+        }
+
+        @media (max-width: 1200px) {
+
+            gap: 10px;
+
+            h3 {
+                padding-bottom: 10px;
+            }
+
+
+        }
+
+        @media (max-width: 992px) {
+            grid-area: 2 / 1 / span 1 / span 2;
+            justify-self: end;
+
+        }
+
+        @media (max-width: 576px) {
+            grid-area: span 1;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-self: start;
+        }
+
+
+
     }
 
 }
 
-#vigne03 {
-    display: none;
+.TitreAbout-Me {
+    position: relative;
+    text-align: center;
+    z-index: 100;
+    
+    h2 {
+        background-color: hsla(41, 100%, 96%, 0.5);
+        border-radius: 30px;
+         padding: 10px 20px;
+        width: max-content;
+        margin: auto;
+    }
 }
 
-svg {
+#vigne03 {
+    display: none;
+    z-index: 1;
 
-    scale: 1.2;
+
+
+}
+
+.vigne03 {
     position: absolute;
     overflow: visible;
+    width: 10%;
+    max-height: 18%;
+    height: auto;
     rotate: 80deg;
-    top: 140%;
-    left: 10%;
-
+    top: 25%;
+    left: 25vw;
     z-index: 1;
+
+
+
 
 
     .cls-5,

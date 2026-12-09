@@ -112,7 +112,7 @@ const About_Me = () => {
 
   return (
     <section ref={scopeRef} className="About-Me">
-      <svg>
+      <svg className="vigne03" viewBox="0 0 100 100">
         <g id="vigne03">
           <g id="tige">
             <path className="cls-6 tige" d="M5.68,389.87c19.68-35.49,52.23-79.68,104.77-100.59,100.23-39.9,163.28,48.62,273.68,23.03,120.56-27.95,122.22-151.32,228.07-161.35,87.31-8.27,117.93,72.66,224.47,88.99,100.96,15.47,194.33-38.67,260.69-90.94" />
@@ -200,15 +200,20 @@ const About_Me = () => {
           </g>
         </g>
       </svg>
-      <h2>À propos de moi</h2>
+      <div className="TitreAbout-Me">
+        <h2  >À propos de moi</h2>
+      </div>
       <div className="Contenue">
         <div className="Image">
           <img className="Image_Moi" src="./images/png/image_moi.png" alt="" />
         </div>
         <div className="Infos">
           <p>Bonjour je suis Myriam Gévry-Nethersole. J’étudie dans le domaine du multimédia, au cégep de Saint-Jérôme. Je cherche un stage dans le domaine du web. Je suis une personne organisée, perfectionniste et créative</p>
-          <div className="Contactez-Moi">
-            <h3>Contactez-moi</h3>
+
+        </div>
+        <div className="Contactez-Moi">
+          <h3>Contactez-moi</h3>
+          <div className="Contactes">
             <Contacte icone="./images/svg/icone_phone_background.svg" texte="438-831-1277" />
             <a href="mailto:myriamgevrynethersole@gmail.com"><Contacte icone="./images/svg/icone_email_background.svg" texte="myriamgevrynethersole@gmail.com" /></a>
             <a target="_blank" href=" https://github.com/myriamgevrynethersole"><Contacte icone="./images/svg/icone_github_background.svg" texte="https://github.com/myriamgevrynethersole" /></a>

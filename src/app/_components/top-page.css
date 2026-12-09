@@ -8,14 +8,114 @@
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    padding: 32px;
     background-color: hsla(41, 100%, 96%, 0.75);
-    
+
+    @media (max-width: 425px) {
+        height: 80px;
+    }
 }
+
 .Logo {
     height: 65px;
     width: 150px;
     background-image: url("../../../public/logo.svg");
     background-repeat: no-repeat;
     background-position: center;
+
+
+    @media (max-width: 576px) {
+        height: 60px;
+        width: 120px;
+    }
+
+    @media (max-width: 425px) {
+        height: 50px;
+        width: 100px;
+    }
+
+}
+
+.Menu {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 500;
+    background-color: rgba(255, 249, 236, 0.8);
+    overflow-x: hidden;
+   
+}
+
+.TopMenu {
+    top: 0;
+    right: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100px;
+    padding: 32px;
+}
+
+.IconeMenu {
+    height: 80px;
+    width: 80px;
+    color: var(--dark-green);
+}
+
+.IconeMenu:hover {
+    color: var(--green);
+}
+
+
+.IconeX {
+    height: 80px;
+    width: 80px;
+    color: var(--dark-green);
+
+}
+
+.IconeX:hover {
+    color: var(--green);
+}
+
+
+.Nav {
+    display: grid;
+    position: relative;
+    top: 40%;
+    translate: 0 -50%;
+
+    .Link {
+        margin: 20px 0px;
+        color: var(--dark-green);
+
+        p {
+          
+            font-size: 50px;
+            text-align: center;
+
+            @media (max-width: 768px) {
+                font-size: 40px;
+
+            }
+
+            @media (max-width: 576px) {
+                font-size: 30px;
+            }
+
+            @media (max-width: 425px) {
+                font-size: 20px;
+            }
+
+
+        }
+
+    }
+
+    .Link:hover {
+        color: var(--green);
+    }
 }

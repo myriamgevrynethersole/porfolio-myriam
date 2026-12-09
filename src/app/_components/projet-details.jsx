@@ -80,7 +80,7 @@ const ProjetDetails = ({ projet }) => {
                             </div>
                             <div className="Images">{slide.images.map((image) => (<div key={image} ><img src={image} /></div>))}</div>
                         </div>
-                    ))};
+                    ))}
 
                 </section>
             </ViewTransition>

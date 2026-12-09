@@ -17,7 +17,7 @@ const Liste = () => {
     gsap.to(".Projets-Scroller", {
       scrollTrigger: {
         trigger: scopeRef.current,
-        start: "40% center",
+        start: "30% center",
         end: "+=1000vh bottom",
         scrub: true,
         pin: true,
