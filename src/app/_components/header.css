@@ -81,7 +81,7 @@ span:nth-child(2) {
     font-size: 15vw;
     text-align: left;
     color: var(--rust-orange);
-    z-index: 100;
+    z-index: 1;
 
     @media (max-width: 1200px) {
         font-size: 13vw;
@@ -100,7 +100,7 @@ span:nth-child(3) {
     text-align: right;
     font-size: 4.5vw;
     color: var(--rust-orange);
-    z-index: 100;
+    z-index: 1;
 
     @media (max-width: 1200px) {
         font-size: 4.5vw;

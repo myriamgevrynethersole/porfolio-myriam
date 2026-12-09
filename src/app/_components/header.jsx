@@ -51,7 +51,7 @@ const Header = () => {
     gsap.fromTo(
       splitChars.chars,
       {
-        x: "80vw",
+        x: "100vw",
         ease: "power4.inOut"
       },
       {
